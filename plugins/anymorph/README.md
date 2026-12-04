@@ -48,5 +48,6 @@ Any other MCP client, such as Claude, ChatGPT or Cursor without the plugin: add 
 - `plugins/anymorph/`: the plugin for Claude Code, Codex and Cursor (manifests, MCP config, skill, icons).
 - `gemini-extension.json`, `GEMINI.md`: the Gemini CLI extension at the repository root.
 - `skills/anymorph/`: the skill, copied into `plugins/anymorph/skills/` and `GEMINI.md` by `node scripts/sync-skill.mjs`.
+- `server.json`: the MCP Registry entry.
 
-Guide: https://docs.anymorph.ai/ai-agents/coding-agents. License: MIT.
+Guide: https://docs.anymorph.ai/ai-agents/coding-agents. CLI: `npm install -g @anymorph-ai/cli` (https://docs.anymorph.ai/ai-agents/cli). License: MIT.
