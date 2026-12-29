@@ -9,7 +9,7 @@ Every client talks to the remote MCP server `https://mcp.anymorph.ai`. The first
 Claude Code:
 
 ```bash
-claude plugin marketplace add OPACTOR-DEV/anymorph-plugins
+claude plugin marketplace add anymorph-dev/anymorph-plugins
 claude plugin install anymorph@anymorph
 ```
 
@@ -18,7 +18,7 @@ Then run `/mcp` and choose Authenticate for `anymorph`.
 Codex:
 
 ```bash
-codex plugin marketplace add OPACTOR-DEV/anymorph-plugins
+codex plugin marketplace add anymorph-dev/anymorph-plugins
 codex plugin add anymorph@anymorph
 codex mcp login anymorph
 ```
@@ -28,7 +28,7 @@ The last command opens the sign-in page in your browser.
 Cursor:
 
 ```bash
-cursor-agent plugin marketplace add https://github.com/OPACTOR-DEV/anymorph-plugins
+cursor-agent plugin marketplace add https://github.com/anymorph-dev/anymorph-plugins
 ```
 
 Then open `/plugins` in Cursor Agent and install `anymorph`, and sign in from `/mcp` by choosing Anymorph and Login.
@@ -36,7 +36,7 @@ Then open `/plugins` in Cursor Agent and install `anymorph`, and sign in from `/
 Gemini CLI:
 
 ```bash
-gemini extensions install https://github.com/OPACTOR-DEV/anymorph-plugins
+gemini extensions install https://github.com/anymorph-dev/anymorph-plugins
 ```
 
 Then run `/mcp auth anymorph`.

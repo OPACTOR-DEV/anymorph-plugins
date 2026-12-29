@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.OPACTOR-DEV/anymorph",
+  "name": "io.github.anymorph-dev/anymorph",
   "title": "Anymorph",
   "description": "AI visibility, cited sources, CSV exports, and GEO page management for your Anymorph workspace.",
   "version": "0.1.0",
   "websiteUrl": "https://anymorph.ai",
   "repository": {
-    "url": "https://github.com/OPACTOR-DEV/anymorph-plugins",
+    "url": "https://github.com/anymorph-dev/anymorph-plugins",
     "source": "github"
   },
   "remotes": [
